@@ -1,0 +1,3 @@
+- [ ] receive lab values from frontend
+- [ ] compare values against reference ranges
+- [ ] generate summary
